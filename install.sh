@@ -8,7 +8,6 @@ cmake -B build \
     -D XEUS_OCTAVE_DISABLE_ARCH_NATIVE=1 \
     -D XEUS_OCTAVE_DISABLE_TUNE_GENERIC=0 \
     -D CMAKE_EXPORT_COMPILE_COMMANDS=1 \
-<<<<<<< HEAD
     -D CMAKE_BUILD_TYPE=Release
 cmake --build build
 cmake --install build
@@ -16,11 +15,9 @@ cmake --install build
 # set(CMAKE_CXX_STANDARD 17)
 # set(CMAKE_CSS_STANDARD_REQUIRED ON)
 # set(CMAKE_CXX_EXTENSION OFF)
-=======
     -D CMAKE_BUILD_TYPE=Debug
 #   -D CMAKE_BUILD_TYPE=Release
 cmake --build build
 cmake --install build
 
->>>>>>> display_comment
 
