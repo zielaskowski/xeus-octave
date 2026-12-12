@@ -369,6 +369,8 @@ void xoctave_interpreter::execute_request_impl(
       // do not add inline_comment line
       if (
         c_line.find("disp") == 0 ||      //
+        c_line.find("fprintf") == 0 ||   //
+        c_line.find("printf") == 0 ||    //
         c_line.find("pkg") == 0 ||       //
         c_line.find("syms") == 0 ||      //
         c_line.find("graphics") == 0 ||  //
